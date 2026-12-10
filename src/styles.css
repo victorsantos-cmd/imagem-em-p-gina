@@ -154,3 +154,19 @@
     color: var(--color-foreground);
   }
 }
+
+:root {
+  --brand: oklch(0.42 0.13 150);
+  --brand-deep: oklch(0.3 0.09 155);
+  --lime: oklch(0.88 0.2 128);
+  --lime-soft: oklch(0.94 0.14 125);
+  --cream: oklch(0.975 0.006 100);
+}
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-lime: var(--lime);
+  --color-lime-soft: var(--lime-soft);
+  --color-cream: var(--cream);
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
